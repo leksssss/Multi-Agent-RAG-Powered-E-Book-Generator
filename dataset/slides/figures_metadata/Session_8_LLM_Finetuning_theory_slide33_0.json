@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a process flow involving two models: a Pre-trained LLM (Large Language Model) and an Instruct LLM (Instructable Large Language Model). The Pre-trained LLM is shown to perform tasks such as summarizing text, rating reviews, translating text into Python code, and identifying places. These tasks are represented as dashed boxes connected to the Pre-trained LLM with arrows, indicating the flow of tasks. The Instruct LLM is shown to be fine-tuned on many tasks, as indicated by the text above it. The image is likely used to illustrate the capabilities and applications of these language models in various tasks."
+}

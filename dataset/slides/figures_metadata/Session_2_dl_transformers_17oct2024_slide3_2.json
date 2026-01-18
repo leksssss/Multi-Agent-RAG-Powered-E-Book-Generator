@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a process flow for fine-tuning a language model, specifically BERT, with data from Wikipedia. The flow includes steps for question-answering (QA), sentiment analysis, and identifying named entities such as person, location, and organization. The diagram uses a combination of rectangles, circles, and arrows to represent the flow of data and processes."
+}

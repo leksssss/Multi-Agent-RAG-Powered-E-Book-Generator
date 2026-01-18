@@ -1,0 +1,4 @@
+{
+    "image_type": "heatmap",
+    "description": "The image displays a heatmap overlaid on a bar chart. The heatmap uses a color gradient to represent different values, ranging from -1.00 to 1.00, with a color scale on the right side indicating the corresponding values for each color. The bar chart shows the distribution of 'Token Position' across different 'Embedding Dimension' values, which are indicated on the x-axis from 0 to 60. The bars are colored according to the heatmap, suggesting that the color intensity represents the value of the bars at each position."
+}

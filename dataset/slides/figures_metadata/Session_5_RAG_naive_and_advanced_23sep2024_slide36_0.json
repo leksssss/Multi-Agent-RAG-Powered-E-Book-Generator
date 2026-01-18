@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains text explaining the concept of Sentence Window Retrieval, a chunking technique used in text generation. It describes the process of selecting context from a knowledge base based on a query and using a broader version of this context for more robust text generation. The text also mentions embedding a limited set of sentences with additional context referred to as 'window context,' which is stored separately and linked to the sentences. This context is reintegrated before the sentences are sent to the Large Language Model (LLM) for generation, enhancing overall contextual comprehension."
+}

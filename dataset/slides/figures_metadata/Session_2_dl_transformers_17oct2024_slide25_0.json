@@ -1,0 +1,4 @@
+{
+    "image_type": "text_snippet",
+    "description": "A code snippet demonstrating how to use the Tiktoken library to encode a text prompt and retrieve the token count for a specific model."
+}

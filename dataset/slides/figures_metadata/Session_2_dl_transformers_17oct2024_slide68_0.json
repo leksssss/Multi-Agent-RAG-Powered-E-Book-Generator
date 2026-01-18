@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image displays a series of tables with binary masks for different sequences labeled B1, B2, and B3. Each table represents a sequence with a grid layout, where some cells are filled with a dark color indicating the binary mask. The tables are labeled T1 through T5, suggesting a sequence or progression of data or steps. Additionally, there is a separate table labeled 'Causal mask' with a similar grid layout and dark-colored cells."
+}

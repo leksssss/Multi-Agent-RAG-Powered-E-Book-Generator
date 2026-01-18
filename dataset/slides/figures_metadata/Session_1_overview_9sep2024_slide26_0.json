@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image displays a table with columns labeled 'id', 'qid1', 'qid2', 'question1', 'question2', and 'is_duplicate'. The table contains rows of data with various questions and their corresponding duplicate questions or related questions. The 'is_duplicate' column indicates whether the question is a duplicate or not, with '0' for no and '1' for yes."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains a slide with text outlining arguments for certain parameters in a programming or technical context. It includes details about 'context', 'use_cache', and 'config_list' with their types and optional nature. An example is provided for the 'context' parameter, demonstrating how it can be used in a prompt."
+}

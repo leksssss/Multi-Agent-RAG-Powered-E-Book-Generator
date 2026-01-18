@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a conceptual diagram illustrating the relationship between Machine Learning, Analytics, and Data Lake. Arrows indicate the flow of data or influence from Machine Learning to Analytics and from Analytics to Data Lake. Below the Data Lake, there are two icons representing 'On-premises Data Movement' and 'Real-time Data Movement', suggesting different methods of data handling or transfer."
+}

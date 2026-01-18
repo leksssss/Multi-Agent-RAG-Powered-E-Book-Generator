@@ -1,0 +1,4 @@
+{
+    "image_type": "text_based_instructional_slide",
+    "description": "The image displays a text-based instructional slide with a section titled 'INSTRUCTIONS' followed by a dashed border box containing guidelines for answering questions based on provided context. Below this, there is a section labeled 'CONTEXTS (EXTERNAL INFO)' that provides information about Large Language Models (LLMs) and their use in Natural Language Processing (NLP). It mentions that LLMs are useful for developers building NLP enabled applications and can be accessed through various libraries. A question is posed at the bottom of the slide asking which libraries and model providers offer LLMs, with a space for the answer to be filled in. The slide is labeled as 'A typical prompt structure.'"
+}

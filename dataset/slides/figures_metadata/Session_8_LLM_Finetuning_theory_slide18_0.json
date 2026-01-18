@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image displays a block diagram related to FP32 (32-bit floating-point) and BFLOAT16 (16-bit floating-point) data types. It shows the storage of a specific value '3.141592' in both data types, with the FP32 representation using 4 bytes of memory and the BFLOAT16 representation using 2 bytes of memory. The diagram includes representations of the sign, exponent, and fraction components for both data types, with the FP32 having 1 bit for the sign, 8 bits for the exponent, and 23 bits for the fraction, while the BFLOAT16 has 1 bit for the sign, 8 bits for the exponent, and 7 bits for the fraction. The diagram also indicates the range of values that can be stored, with both types having a minimum and maximum value, and the BFLOAT16 having a truncated range compared to the FP32."
+}

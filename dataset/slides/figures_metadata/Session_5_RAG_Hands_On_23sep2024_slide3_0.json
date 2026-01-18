@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating the indexing and query processes required for creating a Retrieval Augmented Generation (RAG) system. The flowchart includes various stages such as 'Documents', 'Chunker', 'Chunks', 'Database', 'Missing Content', 'Query Process', 'Rewriter', 'New Query', 'Retriever', 'Ranked Chunks', 'Reranker', 'Consolidator', 'Reader', and 'Response'. It also highlights potential failure points in red boxes, such as 'Incorrect Specificity', 'Not Extracted', 'Missed Top Ranked', 'Not in Context', 'Wrong Format', and 'Incomplete'. The image is sourced from 'Seven Failure Points When Engineering a Retrieval Augmented Generation System' and is expanded from figure 19 of the referenced material."
+}

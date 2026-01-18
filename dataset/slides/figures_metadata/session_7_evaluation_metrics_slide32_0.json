@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "Figure 1: RubricEval flow chart. Expert-generated instructions and instruction specific criteria are used to generate a detailed rubric for each instruction, which is used by the evaluator (GPT-40) along with the response of the model being evaluated to generate an absolute score and textual feedback."
+}

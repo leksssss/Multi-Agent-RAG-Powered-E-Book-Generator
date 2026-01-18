@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a Python function definition for 'find_all_linear_names' which is used to determine the names of layers to be trained in a neural network model. The function includes conditional logic to handle different bit sizes for the layers and uses a set to store the unique module names. The code snippet also shows the assignment of the function to the variable 'modules' and the subsequent output of 'modules'."
+}

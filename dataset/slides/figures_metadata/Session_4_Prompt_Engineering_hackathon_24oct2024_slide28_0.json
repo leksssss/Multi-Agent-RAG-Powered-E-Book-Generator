@@ -1,0 +1,4 @@
+{
+    "image_type": "text_based_question_and_answer_format",
+    "description": "The image displays a question and answer format related to the Apple Remote. The question asks which device, aside from the Apple Remote, can control the program Apple Remote was originally designed to interact with. The answer provided is 'iPhone, iPad, and iPod Touch.' There are two answer options given: (1a) Standard, which is marked incorrect, and (1b) CoT (Reason Only), which is marked as the correct answer with a detailed reasoning that Apple Remote was originally designed to interact with Apple TV, which can be controlled by iPhone, iPad, and iPod Touch. The image also includes a citation 'Yao et al. (2023)' at the bottom."
+}

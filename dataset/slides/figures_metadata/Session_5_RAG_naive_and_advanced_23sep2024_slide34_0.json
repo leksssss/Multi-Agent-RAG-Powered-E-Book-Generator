@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a process flow for document analysis using a Latent Dirichlet Allocation (LDA) model. It shows the transformation of original documents into chunks and embeddings, which are then used to calculate cosine similarity between queries and documents. The process involves multiple chunks and embeddings, leading to a response based on the cosine similarity scores."
+}

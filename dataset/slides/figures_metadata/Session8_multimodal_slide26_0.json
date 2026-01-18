@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image is a block diagram illustrating a sequence-to-sequence Transformer model trained on multitask data for speech processing tasks. It includes sections for multitask training data, sequence-to-sequence learning, multitask training format, and a detailed flow of the model's process from input to output. The diagram shows various components such as Transformer Encoder Blocks, Transformer Decoder Blocks, Sinusoidal Positional Encoding, and a Log-Mel Spectrogram. It also depicts the multitask training format with different tasks like language identification, transcription, speech translation, and voice activity detection. The diagram is labeled with examples of English and non-English text, and it highlights the use of special tokens for task specification or classification targets."
+}

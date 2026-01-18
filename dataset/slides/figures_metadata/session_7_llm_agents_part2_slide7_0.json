@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart with various decision points and processes related to handling a question. It starts with a 'Question' that branches into two paths: '[related to index]' and '[unrelated to index]'. The '[related to index]' path leads to 'Retrieve Documents', then to 'Grade Documents', and finally to a decision point asking 'Any doc irrelevant?'. If 'Yes', it leads to 'Hallucinations?', and if 'No', it leads to 'Generate Answer'. The '[unrelated to index]' path leads directly to 'Web Search'. The flowchart includes decision points with 'Yes' and 'No' outcomes that guide the flow to the next step. The diagram uses different shapes such as ovals, rectangles, and diamonds to represent different types of steps or decisions."
+}

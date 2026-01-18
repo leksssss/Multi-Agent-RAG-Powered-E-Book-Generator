@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains a list of elements that a prompt may contain, including Instruction, Context, Input Data, and Output Indicator, each followed by a brief explanation."
+}

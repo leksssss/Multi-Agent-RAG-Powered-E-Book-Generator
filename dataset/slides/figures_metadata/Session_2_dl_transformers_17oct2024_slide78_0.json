@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a block diagram of a neural network architecture for a transformer encoder model. It includes an embedding layer, a classification layer, and a transformer encoder. The classification layer is described as fully-connected layer, GELU, and Norm. There are multiple weight matrices labeled from W'1 to W'5 and O1 to O5, indicating different layers and operations within the model. The transformer encoder is highlighted in a blue box, suggesting its significance in the architecture."
+}

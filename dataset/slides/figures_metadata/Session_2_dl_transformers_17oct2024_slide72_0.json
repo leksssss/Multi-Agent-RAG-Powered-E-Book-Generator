@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image displays a table with various parameters and values related to a model or experiment setup. The table is divided into sections labeled (A), (B), (C), (D), and (E), each with different configurations and results for parameters such as 'N', 'd_model', 'd_ff', 'h', 'dk', 'dv', 'P_drop', 'eps', 'train steps', 'PPL (dev)', 'BLEU (dev)', and 'params'. The section (E) is noted to have 'positional embedding instead of sinusoids'. The table includes numerical data and is likely used for comparing the performance of different model configurations."
+}

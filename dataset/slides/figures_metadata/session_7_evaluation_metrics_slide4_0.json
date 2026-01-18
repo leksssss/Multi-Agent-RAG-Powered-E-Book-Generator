@@ -1,0 +1,4 @@
+{
+    "image_type": "Venn diagram",
+    "description": "The image displays a Venn diagram categorizing different types of scores used in natural language processing (NLP). The diagram is divided into three main categories: 'Word-based', 'Embedding Models', and 'Large Language Models'. Each category is represented by a different color and contains a list of specific scores or models associated with it. 'Word-based' includes BLEU, ROUGE, and METEOR scores. 'Embedding Models' encompasses QAG Score, GPT Score, SelcCheckGPT, BERT Score, and Movescore. 'Large Language Models' contains GEval, Prometheus, Levenshtein Distance, NLI, and BLEURT. The diagram also shows overlapping areas between the categories, indicating that some scores are used across multiple types of models."
+}

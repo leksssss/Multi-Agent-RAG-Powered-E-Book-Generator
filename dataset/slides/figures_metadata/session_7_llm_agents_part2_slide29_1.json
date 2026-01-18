@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a snippet of code defining various agents with attributes such as name, system message, code execution configuration, and LLM configuration."
+}

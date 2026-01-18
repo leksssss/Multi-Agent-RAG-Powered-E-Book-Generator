@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart of a neural network model with various layers. It includes a 'Scaled Dot-Product Attention layer' at the top, followed by a 'MatMul' layer, then a 'SoftMax' layer, an optional 'Mask' layer, a 'Scale' layer, and another 'MatMul' layer at the bottom. There are arrows indicating the flow of data between layers, with inputs labeled 'Q', 'K', and 'V' at the bottom, and an output labeled 'V' at the end."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image is a block diagram illustrating different finetuning methods and their memory requirements. It compares Full Finetuning (No Adapters), LoRA, and QLoRA. The diagram shows the flow of data from the Optimizer State (32 bit) and Adapters (16 bit) through a Base Model, with arrows indicating the direction of data flow. The LoRA section has two 16-bit Transformers, while the QLoRA section includes a 4-bit Transformer with additional components for Parameter Updates, Gradient Flow, and Paging Flow. The CPU is represented with a grid of squares, and the overall layout suggests a focus on the efficiency of memory usage in different finetuning approaches."
+}

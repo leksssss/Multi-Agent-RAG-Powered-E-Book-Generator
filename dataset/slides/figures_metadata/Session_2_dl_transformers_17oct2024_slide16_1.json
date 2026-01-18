@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a hierarchical structure of models used in natural language processing, starting from 'Transformers' at the top, followed by 'Attention based', 'Bi-directional LSTM', 'LSTM based models', 'RNN based models', 'Words Embedding's', and ending with 'Bag of words' at the bottom."
+}

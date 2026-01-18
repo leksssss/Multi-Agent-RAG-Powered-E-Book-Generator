@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a process flow for a machine learning model, specifically focusing on the calculation of the BERT model's relevance score (R_BERT) for a given reference and candidate text. The reference text 'The weather is cold today' is compared to the candidate text 'It is freezing today' using contextual embedding, pairwise cosine similarity, and maximum similarity to compute the final relevance score."
+}

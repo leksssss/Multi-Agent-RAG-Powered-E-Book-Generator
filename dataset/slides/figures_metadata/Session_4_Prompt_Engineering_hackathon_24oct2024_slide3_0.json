@@ -1,0 +1,4 @@
+{
+    "image_type": "text-based diagram",
+    "description": "The image displays a structured overview of various prompt engineering topics, categorized by sections such as 'New Tasks Without Extensive Training', 'Reasoning and Logic', 'Reduce Hallucination', 'User Interaction', 'Fine-Tuning and Optimization', 'Knowledge-Based Reasoning and Generation', 'Improving Consistency and Coherence', 'Managing Emotions and Tone', 'Code Generation and Execution', 'Optimization and Efficiency', 'Understanding User Intent', and 'Metacognition and Self-Reflection'. Each section lists specific prompting techniques or areas, along with references to academic papers and the year of publication. The diagram uses a color-coded system to differentiate between the sections."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a sequential process involving multiple Recurrent Neural Networks (RNNs) connected in a chain. Each RNN is represented by a blue circle, and they are connected by arrows indicating the flow of information. Above the RNNs, there are orange rectangles labeled from Y1 to YN, suggesting a series of outputs or states at different time steps. Below the RNNs, there are red rectangles labeled from X1 to XN, which could represent inputs or data inputs at corresponding time steps. The sequence starts with a blue circle labeled 'State <0>' and ends with a blue circle, indicating the process starts and ends at a specific state. The time steps are labeled from 'Time Step 1' to 'Time Step N', showing the progression of the process over time."
+}

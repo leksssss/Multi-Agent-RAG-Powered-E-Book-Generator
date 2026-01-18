@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram represents a flowchart with a sequence of steps starting from '__start__' leading to '__end__' through various processes such as 'vectorstore', 'retrieve', 'grade_documents', 'websearch', 'generate', and decision points 'not useful' and 'not supported'. The flowchart includes dotted lines indicating alternative paths or outcomes."
+}

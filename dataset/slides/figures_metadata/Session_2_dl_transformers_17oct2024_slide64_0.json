@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a neural network architecture with a 'Scaled Dot-Product Attention' mechanism at its core. It shows a 'Concat' operation at the top, which feeds into the attention mechanism. The attention mechanism is connected to three 'Linear' layers, each receiving input from a different source labeled 'V', 'K', and 'Q'. The output of the attention mechanism is then passed through a 'Linear' layer and multiplied by a scale factor 'h' before being fed into the next layer of the network."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates the process flow within a local operating system involving an 'Agent' and a 'Code Executor'. The 'Agent' is connected to a 'Code Executor' which in turn is connected to a 'Code File' and a 'Console Output'. Arrows indicate the flow of 'Message with code blocks' to the 'Code Executor' and 'Message with execution output' from the 'Code Executor' to the 'Console Output'. The 'Code Executor' is also connected to the 'Local Operating System' through an 'Execute' process."
+}

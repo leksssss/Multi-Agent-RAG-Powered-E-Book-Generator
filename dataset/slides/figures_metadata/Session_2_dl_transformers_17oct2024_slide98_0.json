@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a block diagram illustrating a transformer-decoder model with a training dataset. The training dataset is divided into three sections, each containing tokens from three different articles, with a summarization process applied to each. The transformer-decoder block is connected to two output positions, labeled as 'Output #1' and 'Output #2', with corresponding position and time step information. The diagram also includes a sequence of numbers from 1 to 256, with a highlighted section from 113 to 114, indicating a specific part of the sequence."
+}

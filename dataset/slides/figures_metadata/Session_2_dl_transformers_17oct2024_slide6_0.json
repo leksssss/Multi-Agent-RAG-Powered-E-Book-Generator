@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts the LLM (Large Language Model) Evolutionary Tree, illustrating the development and branching of various language models from 2018 to 2023. Each model is represented as a node in the tree, with lines connecting them to show their progression and influence on subsequent models. The tree includes models such as BERT, RoBERTa, ALBERT, and more recent models like GPT-4, LLaMA-2-Chat, and Claude-2. The image also indicates the status of each model as 'Open' or 'Closed' and includes various technologies and platforms like Google, Microsoft, and OpenAI. The timeline on the left side of the image marks the years from 2018 to 2023, showing the chronological development of these models."
+}

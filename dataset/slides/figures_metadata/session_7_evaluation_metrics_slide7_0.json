@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates the relationship between 'Query', 'Response', and 'Context' in a system. It highlights three key aspects: 'Answer Relevance', which questions if the answer is relevant to the query; 'Context Relevance', which asks if the retrieved context is relevant to the query; and 'Groundedness', which inquires if the response is supported by the context. Arrows indicate the flow of relevance and groundedness between the components."
+}

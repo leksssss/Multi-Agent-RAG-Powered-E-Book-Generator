@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a series of six labeled scenarios, each represented as a block diagram with various elements such as 'Student', 'Assistant', 'Commander', 'Executor', 'Assistant', and 'Chess Board'. Each block diagram is associated with a specific application, labeled from A1 to A6, including 'Math Problem Solving', 'Multi-agent Coding', 'Online Decision Making', 'Retrieval-augmented Chat', 'Dynamic Group Chat', and 'Conversational Chess'. The diagrams illustrate the interaction between different roles and components within each application, with arrows indicating the flow of information or command. Some elements are highlighted with different colors and patterns, such as a 'Speak' icon in red, and a 'Chess Board' in blue. The overall layout suggests a structured comparison of different AI-assisted applications."
+}

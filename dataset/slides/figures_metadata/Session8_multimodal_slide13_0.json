@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a three-step process related to machine learning and image classification. The first step is 'Contrastive pre-training' which shows an image of a dog labeled 'pepper the aussie pup' being input into an 'Image Encoder'. The second step is 'Create dataset classifier from label text' which illustrates a sequence of text inputs 'plane', 'car', 'dog', and 'bird' being processed by a 'Text Encoder'. The third step is 'Use for zero-shot prediction' which shows the output of the 'Image Encoder' with a sequence of image inputs and their corresponding classifications, such as 'a photo of a dog'. The diagram also includes a note explaining that CLIP pre-trains an image encoder and a text encoder to predict which images are paired with which texts in a dataset, and then uses this to turn CLIP into a zero-shot classifier that estimates the best pairings with a given image."
+}

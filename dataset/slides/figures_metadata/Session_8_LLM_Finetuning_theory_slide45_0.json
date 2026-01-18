@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a diagram illustrating a process involving an 'Encoder' and an 'Embedding' component. The Encoder is connected to a 'Self-attention' mechanism, which outputs 'Updated weights for task B'. These updated weights are then fed into the Embedding component. Additionally, there are two tasks, Task A and Task B, represented by mathematical operations involving colored shapes and symbols. Task A includes a multiplication operation with a yellow rectangle and a blue snowflake, while Task B includes a subtraction operation with a green rectangle and a blue snowflake."
+}

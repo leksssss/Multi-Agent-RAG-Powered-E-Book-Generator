@@ -1,0 +1,4 @@
+{
+    "image_type": "text_with_diagrams",
+    "description": "The image displays a conceptual diagram illustrating the process of sentence-window retrieval in the context of a query about the Atlantic meridional overturning circulation (AMOC). It shows a query box with the question 'What are the concerns surrounding the AMOC?' pointing to a detailed text box that discusses the variability of AMOC, the confidence in its changes, and the potential decline of AMOC over the 21st century. There are also references to observational records, simulations, and the impact of AMOC on sea ice and marine life. Additionally, there is a mention of an 'Embedding Lookup' process and a note on what the LLM (Large Language Model) sees, indicating a connection to AI or machine learning concepts."
+}

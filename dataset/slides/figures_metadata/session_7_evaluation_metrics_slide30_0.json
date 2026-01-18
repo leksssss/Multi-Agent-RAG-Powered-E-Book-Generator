@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image displays a table with multiple columns and rows containing data. The columns are labeled 'id', 'session_id', 'conversation_input', 'references', 'length', 'checklist', 'intent', 'primary_tag', and 'secondary_tags'. Each row represents a different entry with corresponding data under these headings. The table appears to be part of a dataset or a structured document related to conversational AI or data analysis, with references to various topics such as 'Editing', 'Planning', 'Information seeking', 'Coding & Debugging', and 'Reasoning'. The entries include unique identifiers, session IDs, conversation inputs, reference codes, lengths of data, checklists, intents, primary tags, and secondary tags related to the content of the conversations or tasks."
+}

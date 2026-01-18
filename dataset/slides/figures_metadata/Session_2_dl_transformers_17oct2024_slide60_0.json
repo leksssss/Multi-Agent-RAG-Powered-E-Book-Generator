@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image displays a matrix with numerical values representing the interaction between words in a sentence. The words are 'YOUR', 'CAT', 'IS', 'A', 'LOVELY', and 'CAT' arranged in rows and columns. The matrix is used to compute self-attention, as indicated by the formula 'Attention(Q, K, V) = softmax(QK^T / dk)' shown on the right side of the image. The matrix is color-coded with 'YOUR' in orange, 'CAT' in light blue, and the other words in a lighter shade of blue. The bottom of the matrix shows the dimensions of the matrix as (6, 6)."
+}

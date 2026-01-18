@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a snippet of code defining a BitsAndBytesConfig for a model with the ID 'meta-llama/Meta-Llama-3-8B'. It specifies the load_in_4bit as True, bnb_4bit_quant_type as 'nf4', and bnb_4bit_compute_dtype as 'torch.bfloat16'."
+}

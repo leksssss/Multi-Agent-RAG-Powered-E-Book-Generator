@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a neural network architecture with multiple layers including 'Add & Norm', 'Feed Forward', 'Multi-Head Attention', and 'Softmax' leading to 'Output Probabilities'. It shows two parallel sequences of layers, one for 'Inputs' and the other for 'Outputs', with 'Positional Encoding' added before and after the main sequence of layers."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a snippet of code, specifically a configuration list for an OpenAI API. It includes details such as the model type, API key, API type, API base, and API version for different models like 'gpt-4', 'gpt-3.5-turbo', and 'llama-7B'. The code is written in a programming language and is likely part of a larger script or function."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a document processing workflow with five main stages: Document Loading, Splitting, Storage, Retrieval, and Output. The process begins with 'URLs' leading to 'Documents' stored in a 'Database'. These documents are then 'Splitted' into 'Splits' and stored in a 'Vectorstore'. The 'Retrieval' stage involves a 'Query' with a '<Question>' prompt that retrieves 'Relevant Splits'. The final 'Output' stage shows a 'Prompt' leading to an 'LLM' (Large Language Model) with a '<Answer>' result."
+}

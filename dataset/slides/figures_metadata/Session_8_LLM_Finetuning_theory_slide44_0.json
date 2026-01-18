@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains text explaining the use of the base Transformer model presented by Vaswani et al. 2017, detailing the dimensions of transformer weights and the number of trainable parameters. It also compares the number of parameters in a model with rank r=8 in LoRA to the original model, highlighting an 86% reduction in parameters to train."
+}

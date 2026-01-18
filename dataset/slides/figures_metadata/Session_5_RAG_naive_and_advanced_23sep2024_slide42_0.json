@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image is a step-by-step diagram explaining the application of the ideal gas law to solve a physics problem. It includes a step-back prompting section, a step-by-step reasoning process, and a final answer section. The original question is about the effect on the pressure of an ideal gas when the temperature is increased by a factor of 2 and the volume is increased by a factor of 8. The step-by-step reasoning leads to the conclusion that the pressure decreases by a factor of 4."
+}

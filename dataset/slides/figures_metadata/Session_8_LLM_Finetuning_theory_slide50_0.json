@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image illustrates the concept of prompt tuning for multiple tasks, showing two separate tasks, Task A and Task B, each with a sequence of steps represented by colored blocks and connected by arrows. There are also symbols indicating a pause or a switch in the process. The text on the right side of the image suggests the action of switching out a soft prompt at inference time to change the task."
+}

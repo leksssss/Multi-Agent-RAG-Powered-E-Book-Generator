@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image displays two HTML tables before and after optimization. The first table lists themes and subthemes with associated data points, while the second table shows the same information with a more organized and color-coded layout for easier observation of token count per cell."
+}

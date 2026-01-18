@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "A table comparing different language models based on various metrics such as val.loss, BLEU, NIST, METEOR, ROUGE_L, and CIDEr. The table includes rankings from 1 to 1024 and highlights the effectiveness of higher rank and the relationship between rank and dataset size."
+}

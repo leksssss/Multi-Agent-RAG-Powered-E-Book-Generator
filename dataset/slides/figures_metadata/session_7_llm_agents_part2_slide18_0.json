@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flow between two agents: 'Code Writer Agent' and 'Code Executor Agent'. The 'Code Writer Agent' contains 'LLM' and sends 'Messages with code blocks' to the 'Code Executor Agent', which in turn contains 'Code Executor' and sends 'Messages with execution output' back to the 'Code Writer Agent'. The flow of information is represented by arrows between the two agents."
+}

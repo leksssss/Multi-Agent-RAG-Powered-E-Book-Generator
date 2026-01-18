@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart related to a system or process involving various components such as 'RAG', 'LangChain', 'PREFECT', 'Embedding model', 'Pinecone', 'Vector DB', 'Indexing', and 'Querying'. Each component is represented by an icon or a label, and arrows indicate the flow or relationship between these components. The 'RAG' section includes icons for 'Course FAQ', 'Course git', 'Question', and 'Answer'. The 'LangChain' section includes a logo and a gpt-3.5-turbo model. The 'PREFECT' section includes an icon for 'Embedding model'. The 'Pinecone' section includes an icon for 'Vector DB'. The 'Indexing' and 'Querying' sections are labeled at the bottom of the diagram. The overall layout suggests a technical or academic context, possibly related to natural language processing or machine learning."
+}

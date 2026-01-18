@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts the process of fine-tuning a pre-trained Language Learning Machine (LLM) model. It shows a flow from a pre-trained LLM to a fine-tuned LLM, with an intermediate step involving task-specific examples. The task-specific examples are represented as a document with placeholders for prompts and completions. The process is labeled as 'LLM fine-tuning' and indicates an improvement in performance after fine-tuning."
+}

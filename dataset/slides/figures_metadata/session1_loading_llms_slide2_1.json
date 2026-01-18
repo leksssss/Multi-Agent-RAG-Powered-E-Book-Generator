@@ -1,0 +1,4 @@
+{
+    "image_type": "screenshot",
+    "description": "A screenshot of a computer interface for starting a Local Inference Server. It includes options for server port, Cross-Origin-Resource-Sharing (CORS), Verbose Server Logs, and Apply Prompt Formatting. There are also buttons to start or stop the server."
+}

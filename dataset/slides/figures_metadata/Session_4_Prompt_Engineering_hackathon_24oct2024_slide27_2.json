@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating the process of thought generation and evaluation in a computational context. It includes sections labeled 'Propose Prompt', 'Value Prompt', 'Thought Generation', and 'Thought Evaluation'. The flowchart shows a sequence of steps starting with an input of numbers, followed by a proposal of mathematical operations, evaluation of the feasibility of reaching a target number, and finally, the generation of thoughts based on the evaluation. The diagram also includes examples of thought generation and evaluation, such as '4+9=13 (left: 10 13 13)' and '10+13+13=36 There is no way to obtain 24 with these big numbers. impossible'. The image is sourced from a document titled 'Tree of Thoughts' with a URL provided."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a process flow for a 'MultiQueryRetriever - LangChain' system. It starts with 'Original documents' on the left, which undergo 'Embedding' to produce 'Q1', 'Q2', and 'Q3', representing multiple queries. These queries are then input into a 'MultiQueryRetriever' which interacts with a 'Vector database'. The retriever processes the queries and retrieves 'Documents' from the database. These documents are then fed into 'Retriever 1', 'Retriever 2', and 'Retriever 3' sequentially. The outputs from these retrievers are combined and processed to produce an 'Answer'. The final output is represented by a graphic of a human brain, symbolizing the 'Answer' to the questions posed by the queries."
+}

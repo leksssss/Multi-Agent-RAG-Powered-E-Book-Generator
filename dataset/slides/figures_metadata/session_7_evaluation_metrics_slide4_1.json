@@ -1,0 +1,4 @@
+{
+    "image_type": "text-based diagram",
+    "description": "A two-dimensional graph with 'Scalable' on the vertical axis and 'Meaningful' on the horizontal axis. There are five points plotted on the graph, each representing a different type of evaluation: Traditional NLP Evals, MLM Evals, LLM Evals, Human Evals, and Ground Truth Evals. The points are color-coded, with Traditional NLP Evals in blue, MLM Evals in light blue, LLM Evals in dark blue, Human Evals in red, and Ground Truth Evals in dark red. The graph is used to position these evaluation types based on their scalability and meaningfulness."
+}

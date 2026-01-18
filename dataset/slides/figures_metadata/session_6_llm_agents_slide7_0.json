@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram starts with an oval labeled 'start' connected to a yellow oval labeled 'Ilm'. From 'Ilm', there are two paths: one leading to an orange oval labeled 'end' and another leading to a yellow oval labeled 'action'. The path to 'action' is marked with a dotted line and the word 'True'."
+}

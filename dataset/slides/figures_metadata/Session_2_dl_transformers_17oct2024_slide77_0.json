@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a diagram illustrating the concept of Masked word prediction or Cloze task using BERT (Bidirectional Encoder Representations from Transformers). The process involves masking out 15% of tokens and predicting the masked token. The diagram shows an input sequence of tokens being processed through a Transformer Encoder with all-to-all self-attention, resulting in a sequence with one token masked. The BERT model then predicts the masked token, with the output showing possible classes and their probabilities. The diagram also includes a visual representation of the input and output sequences, as well as the BERT model's output layer."
+}

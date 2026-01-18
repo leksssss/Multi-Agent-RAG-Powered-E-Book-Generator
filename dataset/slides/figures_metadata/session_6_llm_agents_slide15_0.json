@@ -1,0 +1,4 @@
+{
+    "image_type": "screenshot",
+    "description": "The image shows a webpage with a navigation bar at the top including the LangGraph logo and menu items such as Home, Tutorials, How-to Guides, Conceptual Guides, Reference, and Cloud (beta). Below the navigation bar, there is a section titled 'Tutorials' with a list of topics including Quick Start, Chatbots, RAG, Adaptive RAG, Adaptive RAG using local LLMs, Agentic RAG, Corrective RAG (CRAG), Corrective RAG (CRAG) using local LLMs, Self-RAG, and Self-RAG using local LLMs. The main content area of the screenshot focuses on 'Agentic RAG' with a brief description stating that Retrieval Agents are useful for making decisions about whether to retrieve from an index and that implementing a retrieval agent involves giving an LLM access to a retriever tool, which can be incorporated into LangGraph."
+}

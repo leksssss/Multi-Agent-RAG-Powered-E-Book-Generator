@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a process flow related to a language model (LLM) with stages labeled 'LLM fine-tuning', 'Prepared instruction dataset', 'Model', and 'LLM completion'. There are two examples of LLM completion outputs, each with a prompt and a sentiment classification. The first example classifies the sentiment of the review 'I loved this DVD!' as Neutral, and the second as Positive."
+}

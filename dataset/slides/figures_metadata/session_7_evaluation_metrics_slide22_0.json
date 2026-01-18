@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains text explaining the ROUGE Score and N-gram Co-Occurrence Statistics (ROUGE-N) for evaluating the similarity between a candidate document and a collection of reference documents. It includes mathematical formulas for calculating the ROUGE-N metric for a single reference document and for multiple reference documents."
+}

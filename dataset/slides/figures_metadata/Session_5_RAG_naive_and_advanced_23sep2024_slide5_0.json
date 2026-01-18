@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating the process of querying over structured and unstructured data sources to an application, specifically an LLM (Large Language Model) application, which then interacts with use-cases through QA (Question Answering) or Chat functionalities."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating a process involving a user, a document file upload, and a series of steps leading to an LLM (Large Language Model) generated answer. The process starts with a user uploading a document, which is then processed by 'Streamlit' to ask a question. The question is handled by an 'LLM model' which includes components like 'Character Text Splitter()', 'OpenAI Embeddings()', 'Chroma. from_documents()', and 'Retrieval QA. from_chain_type()'. The final output is an 'LLM generated Answer'. The image also includes the logo of 'LangChain' in the top right corner."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image shows a table with four columns labeled 'id', 'dialogue', 'summary', and 'topic'. Each column contains text entries with various lengths and content. The 'id' column has a single entry '7@8'. The 'dialogue' column contains a text conversation with identifiers like '#Person1#' and '#Person2#'. The 'summary' column has a text summary of the dialogue, and the 'topic' column has a single entry 'get a check-up'. The table also includes a bar graph in each column indicating the length of the text in each entry."
+}

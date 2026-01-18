@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a conceptual representation of Agentic Design Patterns with a focus on the Reflection pattern. It shows a sequence of code snippets and corresponding feedback from a 'Coder Agent' and a 'Critic Agent'. The Coder Agent is shown writing code for a task, with three versions of the code labeled as 'def do_task(x):', 'def do_task_v2(x):', and 'def do_task_v3(x):'. The Critic Agent provides feedback on the code, pointing out a bug in the first version and a failure in the second version during unit testing, suggesting to 'Fix it by ...' and 'Try changing ...' respectively."
+}

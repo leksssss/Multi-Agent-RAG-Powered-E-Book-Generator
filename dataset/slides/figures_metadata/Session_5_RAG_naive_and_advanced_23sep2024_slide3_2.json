@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a comparison between Euclidean Distance and Manhattan Distance using a visual representation with cars and a truck. There are two cars positioned at different points, with arrows indicating the paths to a central point, representing the calculation of distances. One path is labeled 'Euclidean Distance' and is shown as a straight line, while the other is labeled 'Manhattan Distance' and is shown as a path constrained to horizontal and vertical lines, forming a right angle. The Euclidean Distance is represented by a red arrow, and the Manhattan Distance is represented by a green arrow."
+}

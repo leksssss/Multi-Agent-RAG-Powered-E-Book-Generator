@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart with a series of interconnected blocks representing a process or system. At the top, there are two blocks labeled 'Yt-1' and 'Yt' connected by a line, indicating a sequence or flow. Below these, there is a central block labeled 'St' with multiple lines connecting it to other blocks labeled 'St-1', 'St', and so on, suggesting a feedback loop or iterative process. Further down, there are three sets of blocks labeled 'h1', 'h2', and 'h3', each set containing two blocks connected by a line, which could represent different stages or components of a system. These sets are connected to a block labeled 'hT', indicating a final stage or output. The blocks are connected by lines labeled 'Qt-1', 'Qt-2', 'Qt-3', and 'QT', which might represent inputs or parameters at different stages. The overall structure suggests a complex system with multiple feedback loops and stages."
+}

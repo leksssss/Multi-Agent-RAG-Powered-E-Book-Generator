@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "A table comparing words from a predicted sentence with target sentences, showing the number of times each word matches and is clipped in the target sentences."
+}

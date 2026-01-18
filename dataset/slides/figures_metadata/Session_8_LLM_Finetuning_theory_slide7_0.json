@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a three-step process for optimizing a policy using reinforcement learning. Step 1 involves collecting demonstration data and training a supervised policy. Step 2 is about collecting comparison data and training a reward model. Step 3 focuses on optimizing a policy against the reward model using the PPO reinforcement learning algorithm. The process includes prompts being sampled from a dataset, a labeler demonstrating the desired output behavior, and the use of SFT (Soft Policy Transfer) to fine-tune GPT-3.5 with supervised learning. The reward model ranks outputs from best to worst, calculates a reward for the output, and updates the policy using PPO."
+}

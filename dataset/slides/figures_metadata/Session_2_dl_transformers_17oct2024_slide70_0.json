@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a diagram of a transformer block used in machine learning, specifically in the context of transformer models. It shows the flow from input embeddings through a feed forward network (FFN) and self-attention mechanisms to output embeddings. The diagram includes visual representations of the FFN, self-attention, and residual connections with normalization."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image depicts a diagram illustrating the process of embedding in natural language processing. It shows the transformation from input tokens to sentence embeddings and then to transformer positional embeddings. The input is a sequence of words with some marked as [CLS] and [SEP], which are special tokens used in transformer models. The token embeddings are represented by 'E' followed by a subscript number, indicating different embeddings for each token. The sentence embeddings are shown as 'EA' and 'EB' for the first and second sentence, respectively. The transformer positional embeddings are shown as 'E0' to 'E10'. The diagram is sourced from BERT [Devlin et al., 2018], with modifications."
+}

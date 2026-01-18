@@ -1,0 +1,4 @@
+{
+    "image_type": "screenshot",
+    "description": "The image shows a code snippet in a programming environment, likely a Jupyter notebook, demonstrating the use of the AutoTokenizer from the transformers library in Python. The code includes the import statement for AutoTokenizer, the initialization of the tokenizer with a pretrained model, and an example of tokenizing a sequence of text. The output of the tokenizer is displayed, showing the input IDs, token type IDs, and an attention mask for the given text."
+}

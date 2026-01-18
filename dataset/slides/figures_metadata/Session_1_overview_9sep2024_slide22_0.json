@@ -1,0 +1,4 @@
+{
+    "image_type": "screenshot",
+    "description": "The image displays a settings panel for GPU acceleration, specifically focusing on GPU Offload settings. It shows a slider set to 50 out of a maximum of 50, indicating full utilization of the available GPU layers. Below the slider, there are options for 'Low', '50/50', and 'Max' settings. The detected GPU type is listed as Nvidia CUDA, and the context length is set to 8000. Additionally, there is a mention of a token limit of 32768 for a specific function or feature."
+}

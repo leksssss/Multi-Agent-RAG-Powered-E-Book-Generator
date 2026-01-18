@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains a comparison of reasoning trajectories between two methods, ReAct and CoT, on a reasoning task related to the film 'Reign Over Me'. The ReAct trajectory is highlighted in yellow and the CoT trajectory in green. The text outlines the steps taken in each method to reach a conclusion about the film's origin and year of release."
+}

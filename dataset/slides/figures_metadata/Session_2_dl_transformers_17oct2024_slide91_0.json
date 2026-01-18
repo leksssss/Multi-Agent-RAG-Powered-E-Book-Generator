@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image displays a series of block diagrams illustrating the architecture of GPT-2 models of varying sizes: small, medium, large, and extra large. Each block represents a decoder, and the number of decoders increases with the size of the model. The model dimensionality is also indicated for each size, with the small model having 768, medium 1024, large 1280, and extra large 1600."
+}

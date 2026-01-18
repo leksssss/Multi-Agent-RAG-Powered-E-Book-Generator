@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a multi-agent application system involving a user proxy, a teachable agent, and a text analyzer agent. The user proxy is connected to the teachable agent through a 2-way chat, indicating communication between the user and the agent. The teachable agent is shown performing analysis to perform generated analysis, with a connection to a vector database for memo retrieval and storage. The text analyzer agent is also connected to the teachable agent, receiving text to be analyzed. The entire system is labeled as a 'Multi-Agent Application'."
+}

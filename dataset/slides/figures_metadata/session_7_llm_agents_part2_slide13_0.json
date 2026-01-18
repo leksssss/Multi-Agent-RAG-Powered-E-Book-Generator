@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image displays a block diagram for a 'ConversableAgent' with various components labeled. The components include 'Human-in-the-loop', 'Code Executor', 'Tool Executor', 'LLM', and two 'Custom' blocks. The diagram is set against a blue background and is organized in a grid layout with the 'ConversableAgent' title at the top."
+}

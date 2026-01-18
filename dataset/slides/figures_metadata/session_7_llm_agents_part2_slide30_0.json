@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating the interaction between a 'Retrieval-augmented User Proxy' and a 'Retrieval-augmented Assistant'. The process starts with the user providing a 'Question and Context', which is then processed by the user proxy. The user proxy interacts with a database symbolized by a database icon and a Python logo, indicating the use of a programming language or database technology. The flow then moves to the retrieval-augmented assistant, which can provide 'Satisfied Answers or Update Context', receive 'Terminate, feedbacks or Update Context', or lead to 'Satisfied Answers or Terminate'. The flowchart is enclosed within dashed lines, suggesting a system or process boundary. The user proxy and the retrieval-augmented assistant are represented by icons of a person with a headset and a speech bubble, respectively."
+}

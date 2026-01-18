@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating the architecture of a neural network model with components labeled 'Scaled Dot-Product Attention' and 'Multi-Head Attention'. The flowchart shows the sequence of operations starting from 'Q', 'K', 'V' inputs leading to 'Scaled Dot-Product Attention' and then to 'Multi-Head Attention'. The 'Multi-Head Attention' is further broken down into 'Linear' layers and a 'Concat' operation. The diagram also includes 'MatMul' operations and a 'SoftMax' function as part of the process."
+}

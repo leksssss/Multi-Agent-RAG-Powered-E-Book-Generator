@@ -1,0 +1,4 @@
+{
+    "image_type": "screenshot",
+    "description": "The image displays a webpage for a Flight Offers Search API. It includes a base URL, a recommendation to read an Authorization Guide, and a note about the test environment being based on a subset of the production. There are also sections for 'Schemes' with a dropdown menu labeled 'HTTPS' and a 'Shopping' section with 'POST' and 'GET' buttons for retrieving flight offers based on searching criteria."
+}

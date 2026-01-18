@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains a block of text explaining a task that involves comparing the similarity of two sentences based on their semantics. The input text is 'Today is pouring in Bangalore' and the target text is 'Today is a hot day in Bangalore.' The explanation analyzes the meaning and intent of both sentences, concluding that they are not similar and assigning a low similarity score of 0.2 or 20%."
+}

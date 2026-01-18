@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a process flow for updating a model in a machine learning context. It includes a diagram with labeled components such as 'Encoder', 'Self-attention', 'Updated weights', and 'Embedding'. The process steps listed on the right side of the image detail the procedure for updating the model, which involves freezing the original LLM weights, injecting 2 rank decomposition matrices, and training the weights of the smaller matrices. The steps to update the model for inference are also provided, including matrix multiplication of the low rank matrices and adding to the original weights."
+}

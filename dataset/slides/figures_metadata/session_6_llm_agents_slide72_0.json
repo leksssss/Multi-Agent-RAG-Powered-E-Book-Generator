@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a configuration information for Autogen agents, including an agent URL and a list of configuration settings such as model, api_type, base_url, and api_key."
+}

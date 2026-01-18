@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image compares two different methods of Natural Language Processing (NLP): Traditional NLP and LLM (Large Language) Method. Each method is represented by a flow from a congratulatory message to a specific NLP model. The Traditional NLP flows from a congratulatory message to a Classification Model, while the LLM Method flows from the same congratulatory message to a Large Language Model. Both methods include a note about the history of DVT and the start of warfaring on 6/6/2020 with 3mg OD."
+}

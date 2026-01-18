@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a schematic representation of a basic recurrent neural network, illustrating the process of data transformation from a compressed state to an unfolded state through a series of operations involving matrices and vectors."
+}

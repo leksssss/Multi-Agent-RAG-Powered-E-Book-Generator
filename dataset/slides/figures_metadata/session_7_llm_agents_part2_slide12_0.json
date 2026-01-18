@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a conceptual framework for multi-agent conversations using LLMs (Large Language Models). It illustrates the flow of conversations between agents, including a conversational agent, multi-agent conversations, agent customization, flexible conversation patterns, and an example agent chat. The diagram shows different types of chats such as joint chat and hierarchical chat, and includes a plot of META and TESLA stock price change over time, as well as a revised code output graph. The text below the diagram explains that AutoGen enables diverse LLM-based applications using multi-agent conversations, highlighting the customizability and flexibility of the framework."
+}

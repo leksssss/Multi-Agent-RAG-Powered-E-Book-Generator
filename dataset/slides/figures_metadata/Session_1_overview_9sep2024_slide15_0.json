@@ -1,0 +1,4 @@
+{
+    "image_type": "screenshot",
+    "description": "The image displays a dark-themed slide with a section titled 'Streaming responses'. It includes a block of Python code demonstrating how to enable response streaming by setting 'stream=True' and modifying function calls to return a Python generator. The code includes an import statement for 'ollama', a chat function call with specified model and messages, and a for loop to iterate over the stream, printing each chunk of message and content."
+}

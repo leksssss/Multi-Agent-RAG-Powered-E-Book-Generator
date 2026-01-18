@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image illustrates the self-consistency method in a three-step process for solving problems. It includes a flow from a prompt to a language model, then to a 'greedy decode' step, and finally to marginalizing out reasoning paths to reach a final answer. The diagram is accompanied by example problems and solutions, demonstrating the application of the method. The image also contains a figure caption explaining the self-consistency method."
+}

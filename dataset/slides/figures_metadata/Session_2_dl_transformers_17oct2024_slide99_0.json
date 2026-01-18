@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a diagram of a Vision Transformer (ViT) model. It shows the flow from a class labeled 'Bird Ball Car' through an 'MLP Head' to a 'Transformer Encoder'. Below the Transformer Encoder, there is a 'Patch + Position Embedding' section followed by a 'Linear Projection of Flattened Patches' section, which is represented with a series of numbers from 0 to 9 and corresponding images of buildings. The diagram illustrates the process of transforming an input image into a format suitable for the Transformer model to process."
+}

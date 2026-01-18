@@ -1,0 +1,4 @@
+{
+    "image_type": "text_document",
+    "description": "The image shows a title slide for a presentation on 'QLORA: Efficient Finetuning of Quantized LLMs'. It includes the names of the authors, Luke Zettlemoyer, Tim Dettmers, Artidoro Pagnoni, Ari Holtzman, and the affiliation to the University of Washington. The slide also contains an abstract of the presentation, discussing the QLORA approach for finetuning a 65B parameter model on a 48GB GPU, its performance, and the innovations it introduces."
+}

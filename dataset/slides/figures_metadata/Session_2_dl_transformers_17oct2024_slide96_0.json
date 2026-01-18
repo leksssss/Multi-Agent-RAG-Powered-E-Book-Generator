@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a block diagram of a neural network model, specifically a Feed Forward Neural Network with a Masked Self-Attention mechanism. The diagram is divided into two main sections, each labeled 'DECODER'. Within the top section, there are percentage values and words that appear to represent the attention weights or importance of each word in a sequence. The words are '<S>', 'a', 'robot', 'must', 'obey', 'the', 'orders', 'given', and 'it', with corresponding attention weights of 0.1%, 30%, 50%, 0.2%, 0.1%, 0.03%, 0.5%, 0.2%, and 18% respectively. The bottom section shows a sequence of numbers from 1 to 1024, with each number corresponding to a step or iteration in the decoder process. The diagram is color-coded with purple and green, and there are arrows indicating the flow of information or process."
+}

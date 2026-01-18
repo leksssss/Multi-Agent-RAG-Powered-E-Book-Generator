@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image displays a block diagram related to floating-point number representation, specifically showing the storage of a single floating-point number in memory. It illustrates the minimum and maximum values for a 32-bit floating-point number, the sign bit, the exponent, and the fraction. The diagram also shows the binary representation of the number 3.141592 in both 32-bit and 8-bit formats, highlighting the different components of the floating-point representation."
+}

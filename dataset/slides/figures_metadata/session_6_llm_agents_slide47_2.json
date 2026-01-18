@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "A Python code snippet defining a function named 'yes_or_no_filter' that takes three parameters: 'context', 'config', and 'response'. The function returns a boolean value based on the 'yes_or_no_choice' key in the 'context' dictionary being False. If the key is not present, it returns False or any value for text in 'oaia.Completion.extract_text(response)'."
+}

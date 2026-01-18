@@ -1,0 +1,4 @@
+{
+    "image_type": "comparison",
+    "description": "The image compares two different types of prompting methods: Standard Prompting and Chain-of-Thought Prompting. Each method is illustrated with a model input and output example. The first example shows a math problem about calculating the total number of tennis balls after buying more cans, with the correct answer marked with a red 'X' under the standard prompting output. The second example shows a math problem about calculating the number of apples after some were used and more were bought, with the correct answer marked with a green checkmark under the chain-of-thought prompting output."
+}

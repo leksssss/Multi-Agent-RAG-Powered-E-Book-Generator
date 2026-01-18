@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "A table with a matrix Q, K, and V representing input sentence matrices for a self-attention model in natural language processing. The table includes numerical values for each word in the sentence 'YOUR CAT IS A LOVELY CAT' and a column for the output vector '\u03a3'. The matrices are color-coded with Q in orange, K in light blue, and V in teal."
+}

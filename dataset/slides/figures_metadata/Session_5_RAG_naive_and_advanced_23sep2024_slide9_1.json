@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "A screenshot of a Python function definition for 'get_chunks' which is designed to split documents into chunks and return them. The function uses parameters 'docs', 'chunk_size', and 'chunk_overlap'. The code includes comments explaining the purpose of the function and the parameters. It also shows the creation of a 'text_splitter' object using 'RecursiveCharacterTextSplitter' with 'chunk_size' and 'chunk_overlap' parameters, followed by splitting the documents into texts."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a simple number line with two labeled points. The first point is labeled 'FP32' and is positioned at 0.0 on the number line, indicating a 32-bit floating point value. The second point is labeled 'FP16 | BFLOAT16 | INT16' and is positioned at 0 on the number line, indicating a 16-bit floating point value or an 8-bit integer."
+}

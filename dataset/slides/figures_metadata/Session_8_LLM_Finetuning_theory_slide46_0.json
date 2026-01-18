@@ -1,0 +1,4 @@
+{
+    "image_type": "text and diagram",
+    "description": "The image displays a comparison of different models and their performance metrics. It includes a base model labeled 'ROUGE', a 'Full fine-tune ROUGE' with an increase of 80.63%, and a 'LoRA fine tune ROUGE' with a decrease of 3.20%. The text also shows a summary of dialog and a baseline score for 'flan_t5_base'. The diagram uses arrows to indicate the direction of change in performance between the models."
+}

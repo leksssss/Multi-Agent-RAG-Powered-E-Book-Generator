@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating a process involving source code, transformations, embeddings, a vector store, a language model (LLM), and the retrieval of code to generate an answer to a prompt. Additionally, there is a section labeled 'Context-Aware Splitting' showing a code snippet and its transformation into a different format."
+}

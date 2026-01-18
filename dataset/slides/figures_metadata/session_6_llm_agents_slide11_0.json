@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a slide from a presentation titled 'Demo of Super Neta with Agentic Design v1'. It illustrates Prompt Engineering techniques and poses a question about the winner of the Hyderabad parliamentary constituency. Below the question, there is a SQL query example that demonstrates how to select candidate names, party names, and votes secured from the 2019 elections for the Hyderabad constituency, ordered by votes secured in descending order and limited to the top 1 candidate."
+}

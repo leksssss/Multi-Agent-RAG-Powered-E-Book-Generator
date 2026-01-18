@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a process flow for a system named 'history_aware_retriever' within a 'question_answer_chain'. It begins with an 'Input query' that leads to a 'Contextualize query prompt' which is then processed by an 'LLM' (Large Language Model). The output from the LLM is a 'Contextualized query' that is sent to a 'Retriever'. The retriever interacts with 'Documents' to find relevant information. The process concludes with an 'Answer question prompt' that is fed into another 'LLM' to generate an 'Answer'. Additionally, there is a feedback loop from the 'Retriever' to the 'Contextualize query prompt' labeled 'Chat history'. The diagram is divided into two main sections by dashed lines, indicating different stages or components of the process."
+}

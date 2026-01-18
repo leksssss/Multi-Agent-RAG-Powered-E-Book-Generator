@@ -1,0 +1,4 @@
+{
+    "image_type": "line graph",
+    "description": "The image displays a line graph comparing the performance of GPT-3.5 and GPT-4 using zero-shot and agent workflows on the HumanEval dataset. The graph shows various algorithms such as Zero-shot, Reflection, Tool Use, Planning, Multi-Agent, Intervenor, ANPL, Language Agent Tree Search, LDB + Reflexion, CodeT, Reflexion, MetaGPT, Agent Coder, and ANPL. The performance is measured on a scale from 40 to 100, with GPT-3.5 and GPT-4's performance plotted against this scale."
+}

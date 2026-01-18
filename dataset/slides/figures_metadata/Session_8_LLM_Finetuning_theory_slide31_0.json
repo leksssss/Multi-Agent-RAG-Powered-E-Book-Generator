@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flow diagram illustrating the process of fine-tuning a language model. It shows three main components: 'Prompt', 'Model', and 'Completion'. The 'Prompt' box contains the text 'What is the name of the cat? Charlie the cat roamed the garden at night.'. An arrow leads from the 'Prompt' to a central circle labeled 'LM', representing the language model. Another arrow leads from the 'LM' to the 'Completion' box, which contains the text 'What is the name of the cat? Charlie the cat roamed the garden at night. Charlie'. The diagram visually represents the transformation of a prompt through a language model to generate a completion."
+}

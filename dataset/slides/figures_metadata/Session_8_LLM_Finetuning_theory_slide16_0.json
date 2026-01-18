@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image displays a graphical representation of a 32-bit floating point number format, specifically the FP32 (32-bit floating point). It shows the range of values from approximately -2.3E-38 to approximately 2.3E-38. The graph includes labels for the minimum (MIN ~3E-38), zero (0.0), and maximum (MAX ~3E-38) values, as well as the format type (FP32). Additionally, it mentions the range and the format type (FP16 | BFLOAT16 | INT8) for a 16-bit floating point or 8-bit integer."
+}

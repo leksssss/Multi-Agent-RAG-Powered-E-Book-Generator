@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "A Python code snippet defining a function named 'format_docs' that takes a list of documents as an argument. The function iterates over each document, prints it, and then joins the page content of each document into a single string with newline characters between each page."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "text and diagram",
+    "description": "The image shows a conceptual diagram illustrating the idea of 'soft prompt' in prompt tuning. It features a row of yellow bars labeled 'Soft prompt' with 'x' marks on them, followed by a row of white boxes representing inputs. Arrows point from the soft prompts to the inputs, indicating the flow of information. Below the diagram, there is a caption that reads 'The teacher teaches the student with the book.'"
+}

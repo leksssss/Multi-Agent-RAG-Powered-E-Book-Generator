@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image displays a block diagram of a transformer architecture with various training objectives used in a work. It shows the input transformations for fine-tuning on different tasks, where structured inputs are converted into token sequences to be processed by a pre-trained model, followed by a linear+softmax layer."
+}

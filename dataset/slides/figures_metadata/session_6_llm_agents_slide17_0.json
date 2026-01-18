@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram represents a process flow starting with '__start__' leading to an 'agent' which is connected to 'tools'. From 'tools', there are two paths; one leading to 'retrieve' and another to 'generate'. Both 'retrieve' and 'generate' are connected to 'rewrite', which then leads to '__end__'. The connections between the elements are depicted with solid and dotted arrows, indicating the flow of the process."
+}

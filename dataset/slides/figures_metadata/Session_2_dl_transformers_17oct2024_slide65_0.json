@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts two scenarios of attention processes. On the left, labeled 'Self-Attention', there is a single point with an arrow pointing upwards towards a rectangle, indicating a self-referential process. On the right, labeled 'Masked Self-Attention', a similar setup is shown with an additional grey rectangle obscuring part of the scene, suggesting a masking process in the attention mechanism."
+}

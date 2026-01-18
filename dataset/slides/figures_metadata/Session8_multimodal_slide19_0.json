@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating the process of Vision-and-Language Representation Learning and Vision-to-Language Generative Learning. It shows the flow from an Image Encoder to a Q-Former, then to a Large Language Model (LLM), and finally to the output of writing a romantic message that goes along with a photo. The process involves bootstrapping pre-trained image models and large language models."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image displays a process of converting a sentence into a numerical format using tokenization and embeddings. The top part of the image shows the tokenization of the sentence 'This is a input text.' into words and their corresponding part-of-speech tags, followed by numerical values. The bottom part of the image shows the embeddings for each word, represented as numerical vectors."
+}

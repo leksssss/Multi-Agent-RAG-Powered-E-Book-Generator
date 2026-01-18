@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts the architecture of an LLaVA network, which is a type of neural network model designed for language and vision tasks. The diagram shows the flow of data from an input image through various layers of the network, including a vision encoder, a projection matrix, and a language model, leading to a language response."
+}

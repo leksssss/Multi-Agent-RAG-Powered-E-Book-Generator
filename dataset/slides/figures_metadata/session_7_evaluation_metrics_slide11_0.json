@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart outlining a process for setting up and running a summarization application. The steps include getting a dataset, writing the summarizer app and instrumenting it, generating a summary with LLM (Large Language Model), instantiating TruLens and resetting the database, writing feedback functions, creating the TruLens app, and finally running the app under the recorder to visualize the GT agreement and groundedness."
+}

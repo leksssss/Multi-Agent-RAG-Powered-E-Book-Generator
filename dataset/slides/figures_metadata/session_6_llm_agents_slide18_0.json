@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts an 'Agent Graph' with various nodes and edges representing a sequence of operations. The nodes are labeled as 'Input Query', 'Planner', 'WebSearch Tool', 'Researcher', 'Scraping Tool', 'Reporter', 'reviewer', 'End', and 'Final Report'. The edges indicate the flow and connections between these nodes, suggesting a process or workflow. The graph is used to illustrate how different agents or tools interact in a system, with the sequence of operations determined by the connections between nodes."
+}

@@ -1,0 +1,45 @@
+{
+    "Introduction": [
+        "Session_1_overview_9sep2024"
+    ],
+
+    "Tokenization and Embedding": [
+        "Session_2_dl_transformers_17oct2024"
+    ],
+
+    "Transformers": [
+        "Session_2_dl_transformers_17oct2024"
+    ],
+
+    "Prompt Engineering Case Study": [
+        "Session_4_Prompt_Engineering_hackathon_24oct2024",
+        "Session_4_Prompt_Engineering_Hands_on_19Sep2024"
+    ],
+
+    "Retrieval Augmented Generation": [
+        "Session_5_RAG_Hands_On_23sep2024",
+        "Session_5_RAG_naive_and_advanced_23sep2024"
+    ],
+
+    "Agents Based Design": [
+        "session_6_llm_agents",
+        "session_7_llm_agents_part2"
+    ],
+
+    "Evaluation using Trulens": [
+        "session_7_evaluation_metrics"
+    ],
+
+    "Finetuning Large Language Models":[
+        "Session_8_LLM_Finetuning_theory",
+        "session8_finetuning_hands_on"
+    ],
+
+    "Multimodal Large Language Models": [
+        "Session8_multimodal"
+    ],
+
+    "Conclusions": [
+        "session8_conclusions"
+    ]
+}

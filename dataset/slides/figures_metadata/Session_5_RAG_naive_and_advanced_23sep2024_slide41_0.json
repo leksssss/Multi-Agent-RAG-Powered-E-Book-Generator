@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains a set of instructions for an AI language model assistant to generate alternative questions for a user query about quantum mechanics, quantum computing, and nano computing. The original user question is about the relevance of quantum mechanics to job opportunities in the field of quantum computing or nano computing. The AI is tasked to provide five different perspectives on the user question to help overcome the limitations of distance-based similarity search in a vector database."
+}

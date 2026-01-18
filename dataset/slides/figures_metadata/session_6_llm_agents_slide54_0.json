@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains text discussing the benefits of using 'autogen' over 'openai.Completion' and 'openai.ChatCompletion' for enhanced LLM inference, mentioning performance tuning, API unification, caching, error handling, multi-config inference, result filtering, and templating."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart with two entities, 'UserProxyAgent' and 'AssistantAgent', connected by a series of steps indicating a process flow. The flow starts with a question from the UserProxyAgent, followed by an action step involving code execution, and ends with an update step based on the execution result. The process concludes with a successful outcome where the updated code fetches stock data, determining that 'Apple' has the largest year-to-date gain with a percentage value. The flowchart is labeled with terms such as 'TERMINATE' indicating the end of the process."
+}

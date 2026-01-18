@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image illustrates the process of fine-tuning a language model (LLM) from a prompt to a completion. The prompt is 'What is the name of the cat? Charlie the cat roamed the garden at night.' which is fed into the LLM. The completion output from the LLM is 'What is the name of the cat? Charlie the cat roamed the garden at night. The garden was positive.'"
+}

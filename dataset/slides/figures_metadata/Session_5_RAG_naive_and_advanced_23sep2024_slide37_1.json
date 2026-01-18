@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart illustrating the 'In Sentence-window retrieval pipeline'. It shows a sequence of processes starting with 'Documents' which are broken down into 'smaller chunks'. These chunks are then processed through 'Embedding for retrieval tasks' to produce 'Top K retrieved chunks'. The context around these chunks is added back to the retrieved ones, which are then fed into 'Synthesis' involving 'LLM' to generate a 'Response'. The flowchart uses arrows to indicate the flow of processes and includes color-coded boxes to differentiate between the stages."
+}

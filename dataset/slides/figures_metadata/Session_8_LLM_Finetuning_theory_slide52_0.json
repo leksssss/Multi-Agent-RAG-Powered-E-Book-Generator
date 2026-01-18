@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image shows a two-dimensional coordinate system with labeled axes 'x' and 'y'. There are several labeled points and shapes scattered across the plane, including 'fire', 'book', 'jumps', 'fox', 'swim', and 'whale'. The point labeled 'whale' is connected to a point labeled 'swim' by a line segment. There is a text box with the statement 'Trained soft-prompt embedding does not correspond to a known token...'. The image appears to be a visual representation of a concept, possibly related to a machine learning or data analysis context."
+}

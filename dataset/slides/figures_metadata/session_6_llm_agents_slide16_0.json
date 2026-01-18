@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a process flow with various nodes and decision points. It starts with an 'Agent (Node)' that decides to execute a function call to retrieve documents. This leads to a 'Should Retrieve (Conditional Edge)' node, which connects to a 'Tool (Node)' that calls a retrieval tool. The process then moves to a 'Check Relevance (Conditional Edge)' node, where a decision is made based on the relevance of the documents. If the documents are relevant, the process moves to a 'Generate (Node)' that leads to an 'Answer'. If the documents are not relevant, the process ends. Additionally, there is a 'Rewrite (Node)' that connects back to the 'Should Retrieve (Conditional Edge)' node, indicating a possible rewrite action."
+}

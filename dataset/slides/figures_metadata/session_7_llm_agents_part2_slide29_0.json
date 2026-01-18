@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a snippet of code, specifically an import statement for 'autogen' followed by two configuration lists for 'cl_config_list' and 'mistral_config_list'. Each list contains three key-value pairs: 'model', 'api_key', and 'api_base', with different values for each list."
+}

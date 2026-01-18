@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image displays a block diagram illustrating the storage of a floating-point number in FP32 and FP16 formats. The FP32 format is shown with 4 bytes of memory and includes a sign bit, an exponent with 8 bits, and a fraction with 23 bits. The FP16 format is shown with 2 bytes of memory and includes a sign bit, an exponent with 5 bits, and a fraction with 10 bits. Two examples of numbers are given: 3.141592 in FP32 and 3.140625 in FP16, with their respective memory representations and bit patterns."
+}

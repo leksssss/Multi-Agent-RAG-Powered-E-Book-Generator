@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts the architecture of a Generative Pre-trained Transformer (GPT) model. It includes a flowchart with various components such as 'Text Prediction', 'Task Classifier', 'Layer Norm', 'Feed Forward', 'Masked Multi Self Attention', and 'Text & Position Embed'. The flow of information is indicated by arrows, showing the process from 'Text & Position Embed' at the bottom, through the transformer block with causal masked self-attention, and up to the 'Text Prediction' and 'Task Classifier' at the top. The diagram also includes a note about an optional cross-attention module for adding conditional information."
+}

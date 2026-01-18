@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image displays a flowchart related to a task involving a history and query, with responses from LLM A and LLM B. It includes JSON outputs for pairwise and individual analysis, with a focus on the WB-Reward and WB-Score metrics. The flowchart also references an example task involving coding and debugging, data analysis, and includes a checklist with questions for evaluation. Additionally, there are logos and scores for AI models like GPT-4 and AI2 WILDBench, indicating their performance correlation with Chatbot Arena Elo."
+}

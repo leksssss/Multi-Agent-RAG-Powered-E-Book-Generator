@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a block diagram of a Transformer-Decoder model, which is a component of a larger system. The diagram shows the flow from 'orders' to the Transformer-Decoder, which consists of multiple 'DECODER BLOCKS'. Each block is connected in a sequence, with the first block containing 'Feed Forward Neural Network' and 'Masked Self-Attention'. The diagram also includes a sequence of words '<s> robot must obey ...' with corresponding numbers 1 to 4 and a continuation to 4000, indicating the input sequence for the model. The Transformer-Decoder is highlighted with a pink border, and the blocks are outlined in black with dotted lines indicating the sequence."
+}

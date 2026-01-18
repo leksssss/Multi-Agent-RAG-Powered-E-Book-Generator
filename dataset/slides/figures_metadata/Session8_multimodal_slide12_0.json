@@ -1,0 +1,4 @@
+{
+    "image_type": "table",
+    "description": "The image displays a comparison of accuracy percentages for different datasets and models. The datasets include ImageNet, ImageNet V2, ImageNet Rendition, ObjectNet, ImageNet Sketch, and ImageNet Adversarial. The models compared are ResNet101 and CLIP Vit-L. Each dataset has a corresponding accuracy percentage for each model, with some datasets having multiple entries for different models. The accuracy percentages are visually represented with horizontal bars, where the length of the bar corresponds to the percentage value. The percentages range from as low as 2.7% to as high as 88.9%."
+}

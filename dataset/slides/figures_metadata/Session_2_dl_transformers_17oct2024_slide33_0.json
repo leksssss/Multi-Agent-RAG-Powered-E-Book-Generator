@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a comparison between a regular neural network and a Recurrent Neural Network (RNN) through three figures labeled (a), (b), and (c). Each figure illustrates a different aspect of neural network processing. Fig (a) shows a regular neural network with a single input and output. Fig (b) shows a neural network executed multiple times in a loop, indicating a sequence of inputs and outputs. Fig (c) shows an RNN that carries the context through hidden states, suggesting a more complex process where the output is influenced by the sequence of inputs."
+}

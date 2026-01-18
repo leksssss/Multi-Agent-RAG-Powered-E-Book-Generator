@@ -1,0 +1,4 @@
+{
+    "image_type": "line graph",
+    "description": "The image is a line graph comparing the SuperGLUE Score of different tuning methods as a function of the Number of Model Parameters. The methods compared are Full Fine-tuning, Multi-task Fine-tuning, Prompt tuning, and Prompt engineering. The graph shows that as the number of model parameters increases, the SuperGLUE Score also increases for all methods, with Full Fine-tuning and Multi-task Fine-tuning showing a steeper increase compared to Prompt tuning and Prompt engineering. The graph is sourced from Lester et al. 2021, 'The Power of Scale for Parameter-Efficient Prompt Tuning'. A note on the image states that 'Prompt tuning can be as effective as full Fine-tuning for larger models!'."
+}

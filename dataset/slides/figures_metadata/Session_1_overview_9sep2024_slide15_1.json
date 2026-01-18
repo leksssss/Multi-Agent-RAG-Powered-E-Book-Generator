@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a slide from a presentation explaining how to create a custom client in Ollama. It includes a title 'Custom client', a brief explanation of the fields required for creating a custom client, and a code snippet demonstrating how to import a client and send a message using Ollama."
+}

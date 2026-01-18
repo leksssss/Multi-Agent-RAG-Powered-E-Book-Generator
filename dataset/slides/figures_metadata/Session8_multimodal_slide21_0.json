@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts the model architecture of Q-Former and BLIP-2's first-stage vision-language representation learning objectives. It shows the flow from an input image through various processes such as Image Encoder, Feed Forward, Cross Attention, Self Attention, and Image-Text Matching, leading to Image-Grounded Text Generation. The diagram also includes elements like Learned Queries and Attention Masking, with an example input text 'a cat wearing sunglasses' to illustrate the process."
+}

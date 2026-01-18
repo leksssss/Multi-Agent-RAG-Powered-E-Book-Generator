@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a sequence of processing steps in a neural network architecture, specifically focusing on the attention mechanism and its variations. It shows the flow from input to output through various layers including 'Add & Norm', 'Feed Forward', 'Multi-Head Attention', and 'Masked Multi-Head Attention'. The diagram also indicates the use of 'Positional Encoding' at the input and output stages."
+}

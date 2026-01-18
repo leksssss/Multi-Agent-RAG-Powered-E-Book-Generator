@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a document retrieval process involving several components. It starts with 'User Documents' leading to a 'Document Loader' which feeds into a 'Document Text Splitter'. The output from the splitter goes into a 'HUGGING FACE Embedding Model', which then connects to a 'VectorStore'. From the VectorStore, the process moves to a 'Base Retriever' labeled 'LangChain', followed by a 'cohere ReRanker'. The final step in the process is a 'Response' that is sent to 'OpenAI'. The diagram also includes a 'User Query' that interacts with the 'LangChain' component. The bottom of the diagram has a note stating 'Re-Ranking the retrieved document using Cohere ReRanker'."
+}

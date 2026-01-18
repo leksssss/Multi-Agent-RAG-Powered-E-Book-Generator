@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image contains text describing the MultiQueryRetriever, a concept related to distance-based vector database retrieval. It explains the limitations of traditional retrieval methods and how the MultiQueryRetriever addresses these issues by using an LLM to generate multiple queries and retrieve a larger set of potentially relevant documents."
+}

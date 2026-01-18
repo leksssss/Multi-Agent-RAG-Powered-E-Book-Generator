@@ -1,0 +1,4 @@
+{
+    "image_type": "comparison chart",
+    "description": "The image displays a comparison between 'Standard Prompting' and 'Chain-of-Thought (CoT) Prompting' in a model's reasoning process. It shows two examples of questions and answers, with the CoT approach providing a more detailed step-by-step solution to the problem."
+}

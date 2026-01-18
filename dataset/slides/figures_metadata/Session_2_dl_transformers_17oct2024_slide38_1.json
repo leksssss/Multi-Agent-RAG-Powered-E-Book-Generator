@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image depicts a flowchart with a series of blocks and arrows indicating a process or system. At the top, there are two blocks labeled 'Yt-1' and 'Yt' with arrows pointing from 'Yt-1' to 'Yt'. Below these blocks, there is a central block with multiple arrows pointing to and from it, labeled 'St-1' and 'St'. This central block is connected to three other blocks labeled 'h1', 'h2', and 'h3', each with arrows indicating a flow from 'St-1' to 'h1', 'h2', and 'h3' respectively. There are also arrows from 'h1', 'h2', and 'h3' pointing to a block labeled 'hT'. Below the central block, there are three more blocks labeled 'X1', 'X2', and 'X3', each connected to 'h1', 'h2', and 'h3' respectively. The blocks are connected in a way that suggests a sequence or flow of information or processes."
+}

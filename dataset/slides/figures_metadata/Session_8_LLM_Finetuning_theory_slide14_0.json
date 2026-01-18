@@ -1,0 +1,4 @@
+{
+    "image_type": "comparison",
+    "description": "A visual comparison of memory requirements for storing and training a model, with storage needing 4GB at 32-bit full precision and training needing 80GB at 32-bit full precision."
+}

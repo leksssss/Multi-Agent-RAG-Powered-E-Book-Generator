@@ -1,0 +1,4 @@
+{
+    "image_type": "text",
+    "description": "The image displays a mathematical formula defining the Brevity Penalty formula used in traffic engineering. It is a conditional equation that calculates the penalty based on the ratio of the actual travel time (r) to the free-flow travel time (c). The formula is structured with two conditional branches: one for when c is greater than r, and another for when c is less than or equal to r."
+}

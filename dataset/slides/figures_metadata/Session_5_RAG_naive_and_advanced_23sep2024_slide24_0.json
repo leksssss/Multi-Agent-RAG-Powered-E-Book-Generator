@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The diagram illustrates a process flow for handling webpages, involving pre-processing, generating image descriptions, chunking text, and using models and tooling to interact with a vector store."
+}

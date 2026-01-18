@@ -1,0 +1,4 @@
+{
+    "image_type": "block diagram",
+    "description": "The image illustrates the concept of Generative Pre-trained Transformer (GPT-2), showing the input and output process of the model. The input consists of a sequence of words, and the output is represented by a symbol indicating the next word prediction. The diagram also includes a visual representation of the GPT-2 model with an arrow pointing from the input to the output, indicating the flow of information through the model."
+}

@@ -1,0 +1,4 @@
+{
+    "image_type": "screenshot",
+    "description": "The image shows a screenshot of a computer screen with code examples for setting up embedding functions using OpenAI and Hugging Face libraries. The code is written in Python and includes import statements, function definitions, and variable assignments. The OpenAI embedding function is set up with a specific API key and model name, and a proxy agent is configured with a task and a document path. The Hugging Face embedding function is also set up with a specific API key and model name."
+}

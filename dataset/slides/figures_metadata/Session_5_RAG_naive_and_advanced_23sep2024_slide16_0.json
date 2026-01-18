@@ -1,0 +1,4 @@
+{
+    "image_type": "table and graph",
+    "description": "The image contains a table and a graph. The table is titled 'Table 1: PaLM-540B prompting results on HotpotQA and Fever.' It lists different prompt methods along with their corresponding HotpotQA and Fever scores. Below the table, there is a reference note for the HotpotQA EM scores. The graph is titled 'Figure 2: PaLM-540B prompting results with respect to number of CoT-SC samples used.' It shows the Fever Accuracy on the y-axis and the number of CoT-SC trials on the x-axis, with lines representing different methods. The graph has a dashed line indicating the HotpotQA EM score."
+}
